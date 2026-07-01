@@ -1,0 +1,18 @@
+{
+  "name": "ゴミナビ",
+  "short_name": "ゴミナビ",
+  "description": "川口市里エリアのごみ収集予定と品目別の出し方を確認できるWebアプリです。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7faf9",
+  "theme_color": "#1f7a63",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
